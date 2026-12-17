@@ -1,7 +1,6 @@
 domain: engineering.lunar.public
 codeowners:
   - vladaionescu
-compliance: [soc2]
 
 description: Public Earthly agent skills (Lunar, Earthfile, etc.)
 tags: [soc2]
